@@ -7,9 +7,8 @@ import random
 import tkinter as tk
 from tkinter import ttk
 
-from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
-
 # matplotlib draws the population graph inside the Tkinter window
+from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.figure import Figure
 
 from ecosystem import Ecosystem

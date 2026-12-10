@@ -1,25 +1,12 @@
 """Artificial ecosystem: rabbits, foxes and grass.
 
-A field with grass, a few rabbits and a few foxes.
-Every tick, each animal tries to move one cell in a random direction.
-A rabbit eats the grass of its cell; the grass regrows after a few ticks.
-A fox with a rabbit in a neighbouring cell eats it instead of moving
-randomly, and takes its place.
-Every animal loses energy each tick and gains energy by eating.
-With no energy left it dies; with enough energy it has a young.
-The numbers of rabbits and foxes are recorded every tick and shown
-in a graph on the right (needs the matplotlib library).
+Each tick, animals move one cell at random. Rabbits eat grass, which
+regrows; a fox eats a neighbouring rabbit instead of moving. Living
+costs energy, eating gives it: at 0 an animal dies, with enough it has
+a young. A live graph shows both populations (matplotlib).
 
-Play/Pause runs the simulation automatically, Step advances one tick,
-Reset rebuilds the starting scene. "Add rabbit" and "Add fox" put one
-animal on a random free cell.
-
-Every game comes from a seed, like the worlds of Minecraft: the seed
-decides the starting scene (how many animals, where they are, which
-grass is eaten) and every random choice after it, so the same seed
-always plays the same game. Type a seed and press "Use seed", or press
-"New seed" for a random one. Adding animals with the buttons changes
-the game, so it is only the same if you add them at the same ticks.
+The seed decides the start and every random choice, so the same seed
+always plays the same game, unless animals are added at different ticks.
 """
 
 import tkinter as tk
